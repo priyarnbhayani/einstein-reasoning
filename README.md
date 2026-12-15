@@ -1,8 +1,8 @@
 # Einstein’s Three-Way
 
-I changed the clues in the Zebra puzzle but kept the same categories. That gave the puzzle a different solution. The [notebook](notebooks/Einstein_Three_Way_upgraded_metrics.ipynb) reports 100% of entries correct on the original and 96% on the revised version. I counted the revised table as an incomplete solution.
+I tested a language model on three versions of the Zebra puzzle. For the second version, I kept the categories and changed the clues so the puzzle had a different solution. The third version used a new setting, Shawshank.
 
-I also tried a third version set in Shawshank to see what happened when the setting changed.
+The model filled in every entry correctly on the original puzzle and 96% on the revised one. The [notebook](notebooks/Einstein_Three_Way_upgraded_metrics.ipynb) records both the percentage of correct entries and whether the model solved the whole puzzle.
 
 Each version needs its own answer table. The original model replies and API key are omitted.
 
